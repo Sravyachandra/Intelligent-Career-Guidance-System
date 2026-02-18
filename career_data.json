@@ -1,0 +1,23 @@
+{
+  "Data Analyst": {
+    "skills": ["Python", "SQL", "Pandas", "Excel", "Statistics"],
+    "projects": [
+      "Sales Data Analysis Dashboard",
+      "Student Performance Analysis"
+    ]
+  },
+  "Web Developer": {
+    "skills": ["HTML", "CSS", "JavaScript", "Python", "MySQL"],
+    "projects": [
+      "Expense Tracker",
+      "Task Management System"
+    ]
+  },
+  "Machine Learning Engineer": {
+    "skills": ["Python", "Scikit-learn", "Pandas", "Math", "ML Algorithms"],
+    "projects": [
+      "Loan Prediction System",
+      "Fraud Detection Model"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+# User requested exclusions
+app_llm.py
+app_chatbot.py
+
+# Python standard exclusions
+__pycache__/
+venv/
+.env
+*.pyc
+.DS_Store
